@@ -1,6 +1,6 @@
 # 🦖 Pelut Barbut 5.0: Leyenda Suprema de Pangea
 
-Juego de plataformas prehistórico para navegador, en un solo archivo HTML. Creado por F/M.
+Juego de plataformas prehistórico para navegador, en un solo archivo HTML. Un juego de F/M.
 
 ## Jugar
 
@@ -14,7 +14,7 @@ Abre `index.html` en el navegador, o juega desde la página de GitHub Pages de e
 - **🌙 Noche de Raptores**: sobrevive 6 minutos hasta el amanecer
 - Oleaje Jurásico, Carrera Rival, Caza Aérea, Estampida y Coliseo
 
-El multijugador funciona en el mismo dispositivo (teclado, mandos o táctil) y online con un código de sala.
+Todos los modos se pueden jugar online con un código de sala (de 2 a 4 jugadores), en equipo o en competición. «Huida de la lava» también se juega en el mismo dispositivo (teclado, mandos o táctil).
 
 ## Controles
 
